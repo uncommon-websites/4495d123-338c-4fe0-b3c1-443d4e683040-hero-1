@@ -1,0 +1,2 @@
+# 4495d123-338c-4fe0-b3c1-443d4e683040-hero-1
+Hero section variant 1 for 4495d123-338c-4fe0-b3c1-443d4e683040
